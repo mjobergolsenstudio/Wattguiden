@@ -7,7 +7,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-    <meta name="description" content="Er smart strømstyring med app verdt det? Vi ser på funksjoner, besparelser og apper fra Tibber, Cheap Energy, Fjordkraft og flere.">
+    <meta name="description" content="Er smart strømstyring med app verdt det? Vi ser på funksjoner, besparelser og hvilke leverandører som tilbyr de beste appløsningene i 2026.">
     <title>Smart strømstyring med app – verdt det? | Wattguiden.no</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +23,7 @@
             font-family: 'Plus Jakarta Sans', sans-serif;
             background-color: #0b0f17;
             color: #f0f4fc;
-            line-height: 1.75;
+            line-height: 1.7;
             font-size: 17px;
         }
 
@@ -82,7 +82,7 @@
             padding: 48px 20px 80px;
         }
 
-        .meta {
+        .meta-date {
             color: #8d97b0;
             font-size: 0.9rem;
             margin-bottom: 12px;
@@ -91,7 +91,7 @@
         h1 {
             font-size: 2.3rem;
             font-weight: 800;
-            line-height: 1.2;
+            line-height: 1.25;
             margin-bottom: 20px;
             letter-spacing: -0.5px;
         }
@@ -100,13 +100,13 @@
             font-size: 1.12rem;
             color: #8d97b0;
             margin-bottom: 36px;
-            line-height: 1.8;
+            line-height: 1.75;
         }
 
         h2 {
             font-size: 1.55rem;
             font-weight: 700;
-            margin-top: 48px;
+            margin-top: 44px;
             margin-bottom: 16px;
             color: #f0f4fc;
         }
@@ -114,8 +114,8 @@
         h3 {
             font-size: 1.2rem;
             font-weight: 600;
-            margin-top: 32px;
-            margin-bottom: 12px;
+            margin-top: 28px;
+            margin-bottom: 10px;
             color: #e8b84b;
         }
 
@@ -136,7 +136,7 @@
             margin-top: 0;
             font-size: 1.1rem;
             color: #e8b84b;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
 
         .faktaboks ul {
@@ -145,25 +145,26 @@
         }
 
         .faktaboks ul li {
-            position: relative;
+            padding: 7px 0;
             padding-left: 24px;
-            margin-bottom: 10px;
+            position: relative;
             color: #f0f4fc;
+            font-size: 0.98rem;
         }
 
         .faktaboks ul li::before {
             content: "⚡";
             position: absolute;
             left: 0;
-            top: 0;
+            top: 7px;
         }
 
-        ul.normal-list {
-            padding-left: 20px;
-            margin-bottom: 18px;
+        ul.regular-list {
+            margin: 0 0 20px 20px;
+            list-style: disc;
         }
 
-        ul.normal-list li {
+        ul.regular-list li {
             margin-bottom: 8px;
         }
 
@@ -195,16 +196,16 @@
         .cta-boks {
             background: linear-gradient(135deg, #1a1f2e 0%, #131720 100%);
             border: 1px solid #e8b84b;
-            border-radius: 12px;
-            padding: 36px 32px;
+            border-radius: 14px;
+            padding: 36px 40px;
             text-align: center;
-            margin-top: 56px;
+            margin-top: 52px;
         }
 
         .cta-boks h2 {
             margin-top: 0;
             color: #e8b84b;
-            font-size: 1.4rem;
+            font-size: 1.45rem;
         }
 
         .cta-boks p {
@@ -217,36 +218,15 @@
             background-color: #e8b84b;
             color: #0b0f17;
             font-weight: 700;
-            font-size: 1rem;
+            font-size: 1.05rem;
             padding: 14px 36px;
             border-radius: 8px;
-            text-decoration: none;
-            transition: background-color 0.2s;
+            transition: opacity 0.2s;
         }
 
         .cta-knapp:hover {
-            background-color: #f0c95e;
+            opacity: 0.88;
             text-decoration: none;
-        }
-
-        .prosent-boks {
-            background-color: #131720;
-            border: 1px solid rgba(255,255,255,0.07);
-            border-radius: 10px;
-            padding: 24px 28px;
-            margin: 24px 0;
-            text-align: center;
-        }
-
-        .prosent-boks .tall {
-            font-size: 2.8rem;
-            font-weight: 800;
-            color: #e8b84b;
-        }
-
-        .prosent-boks .beskrivelse {
-            color: #8d97b0;
-            font-size: 0.95rem;
         }
 
         footer {
@@ -257,21 +237,7 @@
             text-align: center;
             color: #8d97b0;
             font-size: 0.85rem;
-            line-height: 1.7;
-        }
-
-        footer .logo-footer {
-            font-size: 1.2rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-
-        footer .logo-footer span:first-child {
-            color: #f0f4fc;
-        }
-
-        footer .logo-footer span:last-child {
-            color: #e8b84b;
+            line-height: 1.6;
         }
 
         @media (max-width: 600px) {
@@ -287,6 +253,10 @@
                 gap: 14px;
             }
 
+            .cta-boks {
+                padding: 28px 20px;
+            }
+
             .faktaboks {
                 padding: 22px 20px;
             }
@@ -294,71 +264,80 @@
     </style>
 </head>
 <body>
-
-<nav>
-    <div class="logo"><span>Watt</span><span>guiden</span></div>
-    <ul>
-        <li><a href="index.html">Hjem</a></li>
-        <li><a href="index.html#kalkulator">Kalkulator</a></li>
-        <li><a href="index.html#artikler">Artikler</a></li>
-    </ul>
-</nav>
-
-<main>
-    <p class="meta">Publisert 3. august 2026 · Oppdatert av Wattguiden-redaksjonen</p>
-
-    <h1>Smart strømstyring med app – er det virkelig verdt det?</h1>
-
-    <p class="intro">Stadig flere nordmenn styrer strømforbruket sitt via apper på mobilen. Men gir det faktisk lavere strømregning, eller er det bare en teknisk gadget uten reell verdi? Vi har sett nærmere på hva smart strømstyring innebærer, hvilke leverandører som tilbyr de beste løsningene, og hvor mye du faktisk kan spare.</p>
-
-    <div class="faktaboks">
-        <h3>5 nøkkelpunkter om smart strømstyring</h3>
+    <nav>
+        <div class="logo"><span>Watt</span><span>guiden</span></div>
         <ul>
-            <li>Smart strømstyring kan redusere strømregningen med 10–30 % for en gjennomsnittlig husholdning</li>
-            <li>Apper som Tibber og Cheap Energy flytter forbruk automatisk til timene med lavest spotpris</li>
-            <li>Varmtvannsberedere, elbillading og varmepumper gir størst sparepotensial ved smart styring</li>
-            <li>Du trenger ofte smarte plugger, en HAN-port-leser eller integrasjon med smarthjem-utstyr</li>
-            <li>De fleste strømleverandører tilbyr nå en form for appbasert forbruksinnsikt – men funksjonaliteten varierer stort</li>
+            <li><a href="index.html">Hjem</a></li>
+            <li><a href="index.html#kalkulator">Kalkulator</a></li>
+            <li><a href="index.html#leverandorer">Leverandører</a></li>
         </ul>
-    </div>
+    </nav>
 
-    <h2>Hva er smart strømstyring egentlig?</h2>
+    <main>
+        <p class="meta-date">Publisert 21. desember 2026 · Oppdatert desember 2026</p>
 
-    <p>Smart strømstyring handler om å bruke teknologi – ofte en mobilapp – til å overvåke, analysere og automatisk justere strømforbruket i hjemmet ditt. I stedet for å bruke strøm tilfeldig gjennom døgnet, flytter du forbruket til de timene der strømprisen er lavest. Dette er spesielt verdifullt i Norge, der vi har timesbaserte spotpriser som kan variere enormt i løpet av et enkelt døgn.</p>
+        <h1>Smart strømstyring med app – er det virkelig verdt det?</h1>
 
-    <p>Det hele bygger på den smarte strømmåleren (AMS-måleren) som ble installert i alle norske hjem fra 2019. Denne måleren registrerer forbruket ditt time for time, og via HAN-porten kan tredjepartsapper og -enheter hente ut sanntidsdata om strømbruken din. Det er dette som gjør det mulig for apper som Tibber å gi deg live oversikt over forbruket og automatisere styringen av ulike enheter.</p>
+        <p class="intro">Stadig flere norske strømkunder bruker apper for å overvåke og styre strømforbruket sitt i sanntid. Men holder løftene om lavere regninger og smartere energibruk vann? Vi har sett nærmere på hva de ulike leverandørene tilbyr, hva du faktisk kan spare, og hvem som bør vurdere smart strømstyring i 2026.</p>
 
-    <h3>Automatisk vs. manuell styring</h3>
-
-    <p>Det er viktig å skille mellom to typer smart strømstyring. Den manuelle varianten gir deg innsikt og varsler: appen viser deg morgendagens priser, og du bestemmer selv når du setter på vaskemaskinen eller lader elbilen. Den automatiske varianten går et steg videre og kobler seg direkte til smarte enheter i hjemmet. Da kan appen for eksempel skru av varmtvannsberederen midt på dagen når prisene er høyest, og skru den på igjen klokken 03:00 når strømmen koster en brøkdel.</p>
-
-    <div class="prosent-boks">
-        <div class="tall">10–30 %</div>
-        <div class="beskrivelse">Typisk besparelse med aktiv smart strømstyring ifølge NVE og bransjeestimater</div>
-    </div>
-
-    <h2>Hvilke leverandører tilbyr de beste appene?</h2>
-
-    <p>Det norske strømmarkedet har utviklet seg enormt de siste årene, og flere leverandører satser tungt på appbasert styring og innsikt. Her er en oversikt over de mest relevante aktørene per august 2026:</p>
-
-    <div class="leverandor-grid">
-        <div class="leverandor-kort">
-            <h3>Tibber</h3>
-            <p>Markedslederen innen smart strømstyring. Appen tilbyr sanntidsforbruk, automatisk elbillading, styring av varmtvannsberedere og varmepumper, samt integrasjon med et bredt utvalg smarthjem-enheter. Spotprisavtale uten påslag.</p>
+        <div class="faktaboks">
+            <h3>Nøkkelpunkter – smart strømstyring</h3>
+            <ul>
+                <li>En god strømapp kan hjelpe deg å spare mellom 1 000 og 5 000 kroner i året ved aktiv bruk</li>
+                <li>Automatisk styring av varmtvannsbereder, elbillading og oppvarming gir størst effekt</li>
+                <li>Tibber, Cheap Energy og Hafslund er blant leverandørene med mest avanserte appløsninger</li>
+                <li>Spotpris-varsler og forbruksinnsikt er nå standardfunksjoner hos de fleste leverandører</li>
+                <li>Smart styring krever ofte tilleggsutstyr som smarte plugger eller en strømstyringshub</li>
+            </ul>
         </div>
-        <div class="leverandor-kort">
-            <h3>Cheap Energy</h3>
-            <p>Nykommeren som utfordrer Tibber med en ren, brukervennlig app og lave kostnader. Fokuserer på enkel forbruksoversikt, prisvarsler og automatisk styring av de mest strømkrevende enhetene i hjemmet.</p>
+
+        <h2>Hva er smart strømstyring med app?</h2>
+
+        <p>Smart strømstyring handler om å bruke teknologi – primært en mobilapp – til å få oversikt over strømforbruket ditt og automatisere når du bruker strøm. Målet er enkelt: flytte forbruket til timene der spotprisen er lavest, og dermed redusere den totale strømregningen uten at du nødvendigvis bruker mindre strøm totalt sett.</p>
+
+        <p>I praksis betyr dette at appen kan sørge for at varmtvannsberederen din varmer opp vannet klokken tre om natten i stedet for klokken fem om ettermiddagen, eller at elbilen lader når strømmen koster minst. Mange apper viser også sanntidsdata fra strømmåleren din (AMS-måleren), slik at du kan se nøyaktig hvor mange kilowattimer du bruker akkurat nå – og hva det koster.</p>
+
+        <p>For norske husholdninger med spotprisavtale har dette blitt spesielt relevant de siste årene. Prisforskjellene mellom den dyreste og billigste timen på døgnet kan være betydelige, og det er nettopp denne variasjonen smart strømstyring utnytter.</p>
+
+        <h2>Hvilke leverandører tilbyr de beste appene?</h2>
+
+        <p>Markedet for strømapper har modnet betraktelig, og det er tydelige forskjeller mellom leverandørene når det gjelder funksjonalitet, brukervennlighet og integrasjonsmuligheter. Her er en oversikt over de viktigste aktørene:</p>
+
+        <div class="leverandor-grid">
+            <div class="leverandor-kort">
+                <h3>Tibber</h3>
+                <p>Markedsleder innen smart strømstyring. Tilbyr automatisk styring av varmtvannsbereder, varmepumpe og elbillading. Integrasjon med over 100 smarthjemprodukter. Sanntidsforbruk via Tibber Pulse.</p>
+            </div>
+            <div class="leverandor-kort">
+                <h3>Cheap Energy</h3>
+                <p>Fokuserer på enkel og kostnadseffektiv strømstyring. Brukervennlig app med prisvarsel, forbrukshistorikk og automatisert lading. Populær blant prisbevisste kunder.</p>
+            </div>
+            <div class="leverandor-kort">
+                <h3>Hafslund</h3>
+                <p>Har utviklet sin app betydelig og tilbyr nå detaljert forbruksinnsikt, spotpris-push-varsler og integrasjon med smarthjem-systemer. Stor kundebase gir solid datagrunnlag.</p>
+            </div>
+            <div class="leverandor-kort">
+                <h3>Fjordkraft</h3>
+                <p>Tilbyr forbruksoversikt, strømprognoser og budsjetteringsverktøy. Appen har blitt stadig bedre på å visualisere strømbruk og gi konkrete sparetips tilpasset husholdningen.</p>
+            </div>
+            <div class="leverandor-kort">
+                <h3>Jærkraft</h3>
+                <p>Regional leverandør med en overraskende god app som fokuserer på enkelhet. Gir god oversikt over forbruk og kostnader, med spotpris-varsler og månedsrapporter.</p>
+            </div>
+            <div class="leverandor-kort">
+                <h3>NTE</h3>
+                <p>Har satset på digital kundeopplevelse med app som viser sanntidsforbruk, prisoversikt og sammenligning med lignende husholdninger. Tilbyr også smarthjem-integrasjon.</p>
+            </div>
         </div>
-        <div class="leverandor-kort">
-            <h3>Fjordkraft</h3>
-            <p>En av Norges største strømleverandører med en veletablert app som gir god forbruksinnsikt, budsjettverktøy og strømprisprognoser. Har forbedret smartstyrings-funksjonene betydelig de siste årene.</p>
-        </div>
-        <div class="leverandor-kort">
-            <h3>Hafslund</h3>
-            <p>Storbyenes favoritt med en solid app som tilbyr forbruksoversikt, fakturasporing og integrasjon med utvalgte smarthjem-løsninger. Passer godt for kunder i østlandsområdet.</p>
-        </div>
-        <div class="leverandor-kort">
-            <h3>NTE</h3>
-            <p>Trøndelags egen leverandør tilbyr en stadig bedre app med forbruksanalyse og prisoversikt. NTE har også satset på kundestøtte via appen, noe som gjør det enkelt å få hjelp raskt.</p>
-        
+
+        <h2>Hva kan du faktisk spare?</h2>
+
+        <p>Det store spørsmålet er selvfølgelig: Lønner det seg? Svaret avhenger av flere faktorer, men for de fleste norske husholdninger er potensialet reelt.</p>
+
+        <h3>Automatisk styring av varmtvannsbereder</h3>
+
+        <p>En varmtvannsbereder bruker typisk mellom 2 000 og 4 000 kWh i året. Ved å flytte oppvarmingen til timene med lavest spotpris, kan du spare mellom 500 og 1 500 kroner årlig, avhengig av prissvingningene i ditt prisområde. Denne funksjonen er tilgjengelig hos blant annet Tibber og Hafslund, og krever som regel en smart plugg eller en styringsenhet som kobles til berederen.</p>
+
+        <h3>Smart elbillading</h3>
+
+        <p>For deg som har elbil, er smart lading kanskje den største besparelsen. En gjennomsnittlig elbil bruker rundt 3 000–5 000 kWh i året. Ved å la appen automatisk starte ladingen når spotprisen er lavest over natten, kan du spare mellom 1 000 og 3 000 kroner årlig. Både
