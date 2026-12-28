@@ -1,3 +1,5 @@
+
+
 ```html
 <!DOCTYPE html>
 <html lang="nb">
@@ -5,16 +7,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-    <meta name="description" content="Finn den billigste strømavtalen for elbillading i 2026. Vi sammenligner Tibber, Cheap Energy, Fjordkraft og flere for lavest mulig ladekostnad.">
+    <meta name="description" content="Finn billigste strømavtale til elbilen din i 2026. Vi sammenligner Tibber, Cheap Energy, Fjordkraft og flere for lavest ladekostnad.">
     <title>Strøm til elbil – billigste løsning i 2026 | Wattguiden.no</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         *, *::before, *::after {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
         }
 
         body {
@@ -28,10 +30,11 @@
         a {
             color: #e8b84b;
             text-decoration: none;
+            transition: opacity 0.2s;
         }
 
         a:hover {
-            text-decoration: underline;
+            opacity: 0.82;
         }
 
         nav {
@@ -40,11 +43,12 @@
             justify-content: space-between;
             max-width: 900px;
             margin: 0 auto;
-            padding: 1.5rem 1.25rem;
+            padding: 28px 24px 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.07);
         }
 
         .logo {
-            font-size: 1.5rem;
+            font-size: 1.45rem;
             font-weight: 800;
             letter-spacing: -0.5px;
         }
@@ -60,12 +64,12 @@
         nav ul {
             list-style: none;
             display: flex;
-            gap: 1.5rem;
+            gap: 24px;
         }
 
         nav ul li a {
             color: #8d97b0;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 500;
         }
 
@@ -74,23 +78,25 @@
         }
 
         main {
-            max-width: 900px;
+            max-width: 760px;
             margin: 0 auto;
-            padding: 1rem 1.25rem 3rem;
+            padding: 48px 24px 60px;
         }
 
         .meta-date {
             color: #8d97b0;
-            font-size: 0.9rem;
-            margin-bottom: 0.75rem;
+            font-size: 0.88rem;
+            margin-bottom: 12px;
+            font-weight: 500;
         }
 
         h1 {
-            font-size: 2.25rem;
+            font-size: 2.3rem;
             font-weight: 800;
-            line-height: 1.2;
-            margin-bottom: 1.25rem;
-            letter-spacing: -0.5px;
+            line-height: 1.18;
+            margin-bottom: 22px;
+            letter-spacing: -0.8px;
+            color: #f0f4fc;
         }
 
         h1 span {
@@ -98,46 +104,51 @@
         }
 
         .intro {
-            font-size: 1.1rem;
+            font-size: 1.12rem;
             color: #8d97b0;
-            margin-bottom: 2rem;
-            max-width: 720px;
+            margin-bottom: 36px;
+            line-height: 1.75;
         }
 
         h2 {
             font-size: 1.5rem;
             font-weight: 700;
-            margin-top: 2.5rem;
-            margin-bottom: 1rem;
+            margin-top: 44px;
+            margin-bottom: 16px;
             color: #f0f4fc;
+            letter-spacing: -0.4px;
         }
 
         h3 {
-            font-size: 1.15rem;
+            font-size: 1.18rem;
             font-weight: 600;
-            margin-top: 1.75rem;
-            margin-bottom: 0.6rem;
+            margin-top: 30px;
+            margin-bottom: 12px;
             color: #e8b84b;
         }
 
         p {
-            margin-bottom: 1rem;
+            margin-bottom: 18px;
+            color: #d0d6e6;
         }
 
         .faktaboks {
             background-color: #131720;
-            border: 1px solid rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255,255,255,0.07);
             border-left: 4px solid #e8b84b;
             border-radius: 10px;
-            padding: 1.75rem 2rem;
-            margin: 2rem 0 2.5rem;
+            padding: 28px 32px;
+            margin: 32px 0 40px;
         }
 
-        .faktaboks h3 {
-            margin-top: 0;
-            font-size: 1.1rem;
+        .faktaboks-title {
+            font-size: 1.05rem;
+            font-weight: 700;
             color: #e8b84b;
-            margin-bottom: 1rem;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            font-size: 0.88rem;
         }
 
         .faktaboks ul {
@@ -147,9 +158,10 @@
 
         .faktaboks ul li {
             position: relative;
-            padding-left: 1.5rem;
-            margin-bottom: 0.65rem;
-            color: #f0f4fc;
+            padding-left: 24px;
+            margin-bottom: 11px;
+            color: #d0d6e6;
+            font-size: 0.98rem;
         }
 
         .faktaboks ul li::before {
@@ -159,106 +171,108 @@
             top: 0;
         }
 
-        .leverandor-tabell {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1.5rem 0 2rem;
+        .card {
             background-color: #131720;
+            border: 1px solid rgba(255,255,255,0.07);
             border-radius: 10px;
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 24px 28px;
+            margin: 20px 0;
         }
 
-        .leverandor-tabell th {
-            background-color: rgba(232, 184, 75, 0.1);
+        .card h3 {
+            margin-top: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0 32px;
+            font-size: 0.95rem;
+        }
+
+        thead th {
+            background-color: #131720;
             color: #e8b84b;
             font-weight: 600;
             text-align: left;
-            padding: 1rem 1.25rem;
-            font-size: 0.9rem;
+            padding: 14px 16px;
+            border-bottom: 2px solid rgba(255,255,255,0.07);
+            font-size: 0.88rem;
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
 
-        .leverandor-tabell td {
-            padding: 0.85rem 1.25rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
-            font-size: 0.95rem;
+        tbody td {
+            padding: 13px 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.07);
+            color: #d0d6e6;
         }
 
-        .leverandor-tabell tr:hover td {
-            background-color: rgba(232, 184, 75, 0.03);
+        tbody tr:hover {
+            background-color: rgba(232,184,75,0.04);
         }
 
-        .tips-kort {
-            background-color: #131720;
-            border: 1px solid rgba(255, 255, 255, 0.07);
-            border-radius: 10px;
-            padding: 1.5rem 1.75rem;
-            margin: 1.25rem 0;
-        }
-
-        .tips-kort h3 {
-            margin-top: 0;
-        }
-
-        .cta-boks {
-            background: linear-gradient(135deg, #1a1f2e 0%, #131720 100%);
-            border: 1px solid #e8b84b;
-            border-radius: 12px;
-            padding: 2.5rem 2rem;
+        .cta-section {
+            background: linear-gradient(135deg, #131720 0%, #1a1f2e 100%);
+            border: 1px solid rgba(232,184,75,0.25);
+            border-radius: 14px;
+            padding: 40px 36px;
+            margin: 52px 0 20px;
             text-align: center;
-            margin: 3rem 0 2rem;
         }
 
-        .cta-boks h2 {
+        .cta-section h2 {
             margin-top: 0;
-            color: #e8b84b;
+            font-size: 1.55rem;
+            color: #f0f4fc;
         }
 
-        .cta-boks p {
+        .cta-section p {
             color: #8d97b0;
-            max-width: 560px;
-            margin: 0 auto 1.5rem;
+            max-width: 520px;
+            margin: 0 auto 26px;
         }
 
-        .cta-knapp {
+        .cta-btn {
             display: inline-block;
             background-color: #e8b84b;
             color: #0b0f17;
             font-weight: 700;
-            font-size: 1.05rem;
-            padding: 0.9rem 2.25rem;
+            font-size: 1.02rem;
+            padding: 15px 38px;
             border-radius: 8px;
-            transition: background-color 0.2s;
+            transition: transform 0.18s, box-shadow 0.18s;
+            box-shadow: 0 4px 24px rgba(232,184,75,0.18);
         }
 
-        .cta-knapp:hover {
-            background-color: #d4a63c;
-            text-decoration: none;
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 32px rgba(232,184,75,0.3);
+            opacity: 1;
         }
 
-        ul.innhold-liste {
-            padding-left: 1.25rem;
-            margin-bottom: 1rem;
+        ul.content-list {
+            padding-left: 20px;
+            margin-bottom: 20px;
         }
 
-        ul.innhold-liste li {
-            margin-bottom: 0.5rem;
+        ul.content-list li {
+            margin-bottom: 10px;
+            color: #d0d6e6;
         }
 
         footer {
             max-width: 900px;
             margin: 0 auto;
-            padding: 2rem 1.25rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 32px 24px 40px;
+            border-top: 1px solid rgba(255,255,255,0.07);
             text-align: center;
         }
 
         .footer-logo {
+            font-weight: 800;
             font-size: 1.15rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
+            margin-bottom: 10px;
         }
 
         .footer-logo span:first-child {
@@ -269,40 +283,38 @@
             color: #e8b84b;
         }
 
-        .footer-provisjon {
+        .footer-disclaimer {
             color: #8d97b0;
             font-size: 0.82rem;
-            margin-top: 0.75rem;
-            font-style: italic;
+            line-height: 1.6;
+            max-width: 520px;
+            margin: 0 auto;
         }
 
-        .footer-copy {
-            color: #8d97b0;
-            font-size: 0.82rem;
-            margin-top: 0.35rem;
-        }
-
-        @media (max-width: 640px) {
+        @media (max-width: 600px) {
             h1 {
-                font-size: 1.65rem;
+                font-size: 1.7rem;
             }
-
             h2 {
                 font-size: 1.25rem;
             }
-
+            main {
+                padding: 32px 18px 48px;
+            }
             nav ul {
-                gap: 1rem;
+                gap: 14px;
             }
-
             .faktaboks {
-                padding: 1.25rem 1.25rem;
+                padding: 22px 20px;
             }
-
-            .leverandor-tabell th,
-            .leverandor-tabell td {
-                padding: 0.65rem 0.75rem;
+            .cta-section {
+                padding: 30px 22px;
+            }
+            table {
                 font-size: 0.85rem;
+            }
+            thead th, tbody td {
+                padding: 10px 10px;
             }
         }
     </style>
@@ -318,75 +330,78 @@
     </nav>
 
     <main>
-        <p class="meta-date">Publisert 10. august 2026 · Oppdatert august 2026</p>
+        <article>
+            <p class="meta-date">Publisert 28. desember 2026 · Oppdatert desember 2026</p>
 
-        <h1>Strøm til elbil – <span>billigste løsning</span> i 2026</h1>
+            <h1>Strøm til elbil – <span>billigste løsning</span> i 2026</h1>
 
-        <p class="intro">Lading av elbil utgjør en betydelig del av strømregningen for norske husholdninger. Med riktig strømavtale og smarte ladestrategier kan du spare flere tusen kroner i året. Vi har sammenlignet de mest aktuelle leverandørene og ladeløsningene for 2026.</p>
+            <p class="intro">Norge har over 900 000 elbiler på veiene, og strømkostnaden for lading hjemme er blitt en av de viktigste utgiftspostene for norske bilister. Vi har analysert de mest populære strømavtalene for å finne ut hvem som faktisk gir deg lavest ladekostnad i 2026.</p>
 
-        <div class="faktaboks">
-            <h3>Nøkkelpunkter – elbillading 2026</h3>
-            <ul>
-                <li>En typisk elbil bruker mellom 2 000 og 5 000 kWh per år til lading, avhengig av kjørelengde.</li>
-                <li>Spotprisavtaler med automatisk styring av ladetidspunkt gir ofte den laveste totalkostnaden.</li>
-                <li>Tibber, Cheap Energy og Fjordkraft tilbyr alle integrasjoner som lar deg lade når strømmen er billigst.</li>
-                <li>Nattlading mellom kl. 00 og 06 er typisk 30–60 % rimeligere enn lading på ettermiddagen.</li>
-                <li>Hjemmelader med smart styring kan spare deg 2 000–4 500 kr årlig sammenlignet med «dum» lading.</li>
-            </ul>
-        </div>
+            <div class="faktaboks">
+                <div class="faktaboks-title">Nøkkelpunkter – strøm til elbil 2026</div>
+                <ul>
+                    <li>En typisk elbil bruker 2 000–3 500 kWh per år til hjemmelading, avhengig av kjørelengde.</li>
+                    <li>Spotprisavtaler med lavt påslag gir fortsatt lavest totalkostnad for de fleste elbileiere.</li>
+                    <li>Smart lading (styrt etter timespris) kan kutte ladekostnaden med 20–40 % sammenlignet med fast lading.</li>
+                    <li>Tibber og Cheap Energy tilbyr de mest populære appene for automatisk smartlading i 2026.</li>
+                    <li>Nettleie med kapasitetstrinn gjør det lønnsomt å lade sakte over natten fremfor hurtiglading hjemme.</li>
+                </ul>
+            </div>
 
-        <h2>Hvorfor strømavtalen er avgjørende for ladekostnaden</h2>
+            <h2>Hvorfor strømavtalen din betyr mer enn du tror</h2>
 
-        <p>De fleste norske elbileiere lader hovedsakelig hjemme, og hjemmeladingens kostnad avhenger direkte av hvilken strømavtale du har. Mens forskjellen mellom strømavtaler kan virke liten per kilowattime, blir den merkbar når du lader 3 000–5 000 kWh i året. En forskjell på bare 5 øre per kWh betyr 150–250 kroner i året – og i praksis kan forskjellen mellom en dyr fastprisavtale og en godt optimalisert spotavtale være langt større enn det.</p>
+            <p>Mange elbileiere fokuserer på rekkevidden og ladehastigheten til bilen, men glemmer at valg av strømavtale har enorm innvirkning på de årlige driftskostnadene. Med et forbruk på 3 000 kWh til lading i året kan forskjellen mellom en dyr og en rimelig strømavtale utgjøre 2 000–4 500 kroner per år. Over bilens levetid snakker vi om et femsifret beløp.</p>
 
-        <p>I 2026 ser vi at de fleste forbrukseksperter anbefaler spotprisavtaler for elbileiere. Grunnen er enkel: når du kombinerer en spotavtale med en smart hjemmelader, kan du automatisk flytte ladingen til timene der strømprisen er lavest. Dette er spesielt lønnsomt i perioder med store prisvariasjoner gjennom døgnet, noe som har blitt mer vanlig med økt andel sol- og vindkraft i det nordiske kraftsystemet.</p>
+            <p>I 2026 er strømmarkedet i Norge preget av flere aktører som kjemper hardt om elbileierne. Spotprisavtaler med lave påslag dominerer blant prisbevisste forbrukere, men det finnes også fastprisavtaler og hybridmodeller som kan passe for deg som ønsker mer forutsigbare kostnader.</p>
 
-        <h2>Leverandørsammenligning – hvem er billigst for elbillading?</h2>
+            <h2>De beste strømavtalene for elbillading i 2026</h2>
 
-        <p>Vi har sett nærmere på seks av de mest populære strømleverandørene blant norske elbileiere i 2026. Her vurderer vi månedspris, påslag på spotpris, og ikke minst kvaliteten på appen og smart lading-integrasjoner.</p>
+            <p>Vi har sammenlignet de mest aktuelle leverandørene basert på totalkostnad, app-funksjonalitet for smartlading, og brukervennlighet. Her er oversikten:</p>
 
-        <table class="leverandor-tabell">
-            <thead>
-                <tr>
-                    <th>Leverandør</th>
-                    <th>Avtale</th>
-                    <th>Påslag</th>
-                    <th>Mnd.pris</th>
-                    <th>Smart lading</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Tibber</td>
-                    <td>Spot (time)</td>
-                    <td>0 øre/kWh</td>
-                    <td>49 kr</td>
-                    <td>Ja ✔</td>
-                </tr>
-                <tr>
-                    <td>Cheap Energy</td>
-                    <td>Spot (time)</td>
-                    <td>0 øre/kWh</td>
-                    <td>29 kr</td>
-                    <td>Ja ✔</td>
-                </tr>
-                <tr>
-                    <td>Fjordkraft</td>
-                    <td>Strøm til elbil</td>
-                    <td>1,9 øre/kWh</td>
-                    <td>39 kr</td>
-                    <td>Ja ✔</td>
-                </tr>
-                <tr>
-                    <td>Jærkraft</td>
-                    <td>Spot (time)</td>
-                    <td>1,5 øre/kWh</td>
-                    <td>0 kr</td>
-                    <td>Begrenset</td>
-                </tr>
-                <tr>
-                    <td>NTE</td>
-                    <td>Spot (time)</td>
-                    <td>2,0 øre/kWh</td>
-                    <td>0 kr</td>
-                    <td>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Leverandør</th>
+                        <th>Avtale</th>
+                        <th>Påslag/kWh</th>
+                        <th>Mnd.pris</th>
+                        <th>Smartlading</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Tibber</strong></td>
+                        <td>Spotpris</td>
+                        <td>0 øre</td>
+                        <td>49 kr</td>
+                        <td>Ja, integrert</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cheap Energy</strong></td>
+                        <td>Spotpris</td>
+                        <td>0 øre</td>
+                        <td>29 kr</td>
+                        <td>Ja, via app</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fjordkraft</strong></td>
+                        <td>Flyt</td>
+                        <td>1,9 øre</td>
+                        <td>0 kr</td>
+                        <td>Begrenset</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Jærkraft</strong></td>
+                        <td>Spotpris</td>
+                        <td>0,5 øre</td>
+                        <td>39 kr</td>
+                        <td>Nei</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NTE</strong></td>
+                        <td>Spotpris</td>
+                        <td>1,0 øre</td>
+                        <td>0 kr</td>
+                        <td>Nei</td>
+                    </tr>
+                    
